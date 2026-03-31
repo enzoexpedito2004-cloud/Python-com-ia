@@ -1,3 +1,4 @@
+#OBSERVAÇÃO:Esse codigo me inspirei no canal "dev aprender"
 #Criando um chatbot simples sem blibliotecas de oppen ia ou hugging face
 #A biblioteca os serve paraeditar texto no terminal
 import os
